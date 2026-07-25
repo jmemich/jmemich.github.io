@@ -1,1 +1,3 @@
-- I stole [this guy's](https://colinraffel.com/) website because it is nice.
+# Personal Website
+
+Originally stole [this guy's](https://colinraffel.com/) website.
